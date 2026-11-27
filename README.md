@@ -121,13 +121,9 @@ Banking Loan & Credit Risk Analytics/
 ## Dashboard Screenshots
 
 ### 1. Banking Overview Dashboard
-![Banking Overview Dashboard](./Banking Overview Analytics Dashboard.png)
+![Banking Overview](./Banking Overview Analytics Dashboard.png)
 
-### 2. Loan & Credit Risk Analysis Dashboard
-![Loan & Credit Risk Analysis Dashboard](./Loan_Credit_Risk_Analysis.png)
-
-### 3. Payment Analysis Dashboard
-![Payment Analysis Dashboard](./Payment_Analysis.png)
-
+### 2. Payment Analysis Dashboard
+![Payment Analysis](./Payment_Analysis.png)
 ## Final Conclusion
 This project demonstrates how Power BI can transform customer, loan, and payment data into interactive dashboards. It helps users understand customer profiles, monitor loan performance, identify credit risk, and analyze payment activities. The dashboards support clear and data-driven banking analysis.
