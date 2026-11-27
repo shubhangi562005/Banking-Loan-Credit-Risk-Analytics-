@@ -121,7 +121,7 @@ Banking Loan & Credit Risk Analytics/
 ## Dashboard Screenshots
 
 ### 1. Banking Overview Dashboard
-![Banking Overview Dashboard](./Banking Overview.png)
+![Banking Overview Dashboard](./Banking Overview Analytics Dashboard.png)
 
 ### 2. Loan & Credit Risk Analysis Dashboard
 ![Loan & Credit Risk Analysis Dashboard](./Loan_Credit_Risk_Analysis.png)
